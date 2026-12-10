@@ -1,0 +1,6 @@
+{
+  "name": "KartPlus",
+  "description": "Modern multi-category online marketplace for shoes, mobiles, electronics, fashion, beauty, and home appliances with advanced search filters, secure checkout, and live order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
